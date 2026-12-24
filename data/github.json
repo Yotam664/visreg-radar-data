@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-21T16:55:42Z",
- "finished_utc": "2026-12-21T16:56:22Z",
+ "generated_utc": "2026-12-24T14:53:34Z",
+ "finished_utc": "2026-12-24T14:54:07Z",
  "reliable": true,
  "since": "2026-06-01",
  "watched_repo": "HaiyuWu/visreg",
@@ -83,6 +83,18 @@
  ],
  "repos": [
   {
+   "full_name": "ItsKaiwenDu/V-JEPA-Robust-Overfitting",
+   "url": "https://github.com/ItsKaiwenDu/V-JEPA-Robust-Overfitting",
+   "description": "Investigating robust overfitting during adversarial fine-tuning of V-JEPA 2 with its native latent prediction objective.",
+   "created_at": "2026-10-17T17:59:57Z",
+   "pushed_at": "2026-12-23T18:43:21Z",
+   "topics": [],
+   "adv_keyword": true,
+   "matched_queries": [
+    "adversarial JEPA"
+   ]
+  },
+  {
    "full_name": "lingyuexingkong/jepa-combat",
    "url": "https://github.com/lingyuexingkong/jepa-combat",
    "description": "用2D关键点对抗博弈研究JEPA表征坍缩的实验平台｜A 2D keypoint combat sandbox for testing whether adversarial dynamics reduce JEPA representation collapse. Research proposal + MVP WIP.",
@@ -98,18 +110,6 @@
     "self-supervised-learning",
     "world-models"
    ],
-   "adv_keyword": true,
-   "matched_queries": [
-    "adversarial JEPA"
-   ]
-  },
-  {
-   "full_name": "ItsKaiwenDu/V-JEPA-Robust-Overfitting",
-   "url": "https://github.com/ItsKaiwenDu/V-JEPA-Robust-Overfitting",
-   "description": "Investigating robust overfitting during adversarial fine-tuning of V-JEPA 2 with its native latent prediction objective.",
-   "created_at": "2026-10-17T17:59:57Z",
-   "pushed_at": "2026-12-16T02:02:01Z",
-   "topics": [],
    "adv_keyword": true,
    "matched_queries": [
     "adversarial JEPA"
@@ -144,7 +144,7 @@
    "url": "https://github.com/Yotam664/visreg-radar-data",
    "description": null,
    "created_at": "2026-10-07T18:15:05Z",
-   "pushed_at": "2026-12-17T14:26:30Z",
+   "pushed_at": "2026-12-21T16:56:23Z",
    "topics": [],
    "adv_keyword": false,
    "matched_queries": [
