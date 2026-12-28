@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-24T14:53:34Z",
- "finished_utc": "2026-12-24T14:54:07Z",
+ "generated_utc": "2026-12-28T17:53:52Z",
+ "finished_utc": "2026-12-28T17:54:24Z",
  "reliable": true,
  "since": "2026-06-01",
  "watched_repo": "HaiyuWu/visreg",
@@ -11,7 +11,7 @@
   },
   "repo_search": {
    "ok": true,
-   "detail": "11 queries, 0 failed, 8 unique repos"
+   "detail": "11 queries, 0 failed, 9 unique repos"
   },
   "issues": {
    "ok": true,
@@ -24,7 +24,7 @@
  },
  "counts": {
   "forks": 5,
-  "repos": 8,
+  "repos": 9,
   "issues": 10,
   "code": 0
  },
@@ -83,11 +83,23 @@
  ],
  "repos": [
   {
-   "full_name": "ItsKaiwenDu/V-JEPA-Robust-Overfitting",
-   "url": "https://github.com/ItsKaiwenDu/V-JEPA-Robust-Overfitting",
+   "full_name": "ItsKaiwenDu/vjepa2-robust-overfitting",
+   "url": "https://github.com/ItsKaiwenDu/vjepa2-robust-overfitting",
    "description": "Investigating robust overfitting during adversarial fine-tuning of V-JEPA 2 with its native latent prediction objective.",
    "created_at": "2026-10-17T17:59:57Z",
-   "pushed_at": "2026-12-23T18:43:21Z",
+   "pushed_at": "2026-12-25T04:41:02Z",
+   "topics": [],
+   "adv_keyword": true,
+   "matched_queries": [
+    "adversarial JEPA"
+   ]
+  },
+  {
+   "full_name": "Hetens/AdversarialFeaturesJEPA",
+   "url": "https://github.com/Hetens/AdversarialFeaturesJEPA",
+   "description": null,
+   "created_at": "2026-10-17T16:01:01Z",
+   "pushed_at": "2026-12-25T00:03:16Z",
    "topics": [],
    "adv_keyword": true,
    "matched_queries": [
@@ -116,18 +128,6 @@
    ]
   },
   {
-   "full_name": "Hetens/AdversarialFeaturesJEPA",
-   "url": "https://github.com/Hetens/AdversarialFeaturesJEPA",
-   "description": null,
-   "created_at": "2026-10-17T16:01:01Z",
-   "pushed_at": "2026-12-08T19:53:31Z",
-   "topics": [],
-   "adv_keyword": true,
-   "matched_queries": [
-    "adversarial JEPA"
-   ]
-  },
-  {
    "full_name": "saeefahmed/jepa-reg",
    "url": "https://github.com/saeefahmed/jepa-reg",
    "description": "jepa  paraphrase-detection  adversarial-robustness  bert  paws  hans representation-learning  nlp  pytorch  transformers  reproducibility",
@@ -140,11 +140,23 @@
    ]
   },
   {
+   "full_name": "vincehass/Quantum-Finance",
+   "url": "https://github.com/vincehass/Quantum-Finance",
+   "description": "Quantum-Finance based on JEPA is explicitly built to learn multimodal, correlated future distributions by sampling  n n-bit binary latent actions from a conditional Quantum Circuit Born Machine (QCBM) and training via a sampled energy score plus VISReg regularization.",
+   "created_at": "2026-12-25T01:48:02Z",
+   "pushed_at": "2026-12-25T03:41:19Z",
+   "topics": [],
+   "adv_keyword": false,
+   "matched_queries": [
+    "VISReg"
+   ]
+  },
+  {
    "full_name": "Yotam664/visreg-radar-data",
    "url": "https://github.com/Yotam664/visreg-radar-data",
    "description": null,
    "created_at": "2026-10-07T18:15:05Z",
-   "pushed_at": "2026-12-21T16:56:23Z",
+   "pushed_at": "2026-12-24T14:54:08Z",
    "topics": [],
    "adv_keyword": false,
    "matched_queries": [
